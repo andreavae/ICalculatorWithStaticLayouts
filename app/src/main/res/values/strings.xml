@@ -1,0 +1,22 @@
+<resources>
+    <string name="app_name">ICalculatorWithStaticLayouts</string>
+
+    <string name="calculator_1">1</string>
+    <string name="calculator_2">2</string>
+    <string name="calculator_3">3</string>
+    <string name="calculator_4">4</string>
+    <string name="calculator_5">5</string>
+    <string name="calculator_6">6</string>
+    <string name="calculator_7">7</string>
+    <string name="calculator_8">8</string>
+    <string name="calculator_9">9</string>
+    <string name="calculator_0">0</string>
+
+    <string name="calculator_plus">+</string>
+    <string name="calculator_minus">-</string>
+    <string name="calculator_times">*</string>
+    <string name="calculator_divide">/</string>
+    <string name="calculator_equals">=</string>
+    <string name="calculator_clear">C</string>
+
+</resources>
